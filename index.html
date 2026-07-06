@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSE391 Assignment 02</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>CSE391 - Assignment 02</h1>
+  </header>
+
+  <main>
+
+    <section id="fortune-section">
+      <h2>Question 1: Fortune Generator</h2>
+      <div class="fortune-wrapper">
+        <div id="fortune-box">
+          <p id="fortune-text"></p>
+        </div>
+        <div id="color-buttons">
+          <button class="color-btn green-btn" onclick="applyTheme('green')"></button>
+          <button class="color-btn yellow-btn" onclick="applyTheme('yellow')"></button>
+          <button class="color-btn blue-btn" onclick="applyTheme('blue')"></button>
+          <button class="color-btn orange-btn" onclick="applyTheme('orange')"></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="converter-section">
+      <h2>Weight Converter</h2>
+      <label for="weight-input">Enter value:</label>
+      <input type="text" id="weight-input">
+
+      <label for="conversion-type">Convert:</label>
+      <select id="conversion-type">
+        <option value="poundsToKg">Pounds to Kilograms</option>
+        <option value="kgToPounds">Kilograms to Pounds</option>
+      </select>
+
+      <button id="convert-btn">Convert</button>
+
+      <p>Result: <span id="conversion-result"></span></p>
+    </section>
+
+    <section id="stopwatch-section">
+      <h2>Question 2: Stopwatch</h2>
+      <p id="stopwatch-display">0</p>
+      <button id="start-btn">Start</button>
+      <button id="stop-btn">Stop</button>
+      <button id="reset-btn">Reset</button>
+    </section>
+
+    <section id="todo-section">
+      <h2>Question 3: To-Do List</h2>
+      <label for="task-input">New task:</label>
+      <input type="text" id="task-input">
+      <button id="add-btn">Add Task</button>
+
+      <ul id="task-list"></ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>CSE391 Assignment 02 | Md Shahriar Saif | All Rights Reserved</p>
+  </footer>
+
+  <script src="fortune.js"></script>
+  <script src="converter.js"></script>
+  <script src="stopwatch.js?v=2"></script>
+  <script src="todo.js"></script>
+</body>
+</html>
